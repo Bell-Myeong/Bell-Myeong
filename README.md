@@ -19,9 +19,9 @@
 | 프로젝트 | 프로젝트 소개 및 주요 기술 |
 | --- | --- |
 | **[ONGI — 개인화 상담 서비스](https://github.com/Bell-Myeong/ONGI-counseling)** | 데이터 및 아키텍처 통합 담당. 공개 저장소는 익명 세션과 목업 응답을 활용한 상담 데모이며, Next.js, TypeScript, Prisma, SQLite를 사용합니다. |
-| **[KAOS-EUY — 커스텀 티셔츠 주문 플랫폼](https://github.com/Bell-Myeong/KAOS-EUY)** | 인도네시아 해외 인턴십 팀장 프로젝트. 맞춤형 주문 웹 서비스 제작에 참여했습니다. Next.js, TypeScript, Tailwind CSS, Zustand를 사용합니다. |
+| **[KAOS-EUY — 커스텀 티셔츠 주문 플랫폼](https://github.com/Bell-Myeong/KAOS-EUY)** | 인도네시아 해외 인턴십 팀장 프로젝트. 상품 DB 연동, 비회원 주문 API 및 관리자 관리 기능에 기여했습니다. Next.js, TypeScript, Supabase, PostgreSQL을 사용합니다. |
 | **[Lyric Vocab Lab — 일본어 단어 학습 앱](https://github.com/Bell-Myeong/lyric-vocab-lab)** | 개인 개발 프로젝트. 노래 정보를 기반으로 웹에서 가사를 조회하고, 일본어 형태소를 분석해 단어 뜻을 확인하는 Android 앱입니다. Java, Jsoup, OkHttp, Kuromoji, 외부 사전 API를 사용합니다. |
-| **[FedFR-RE — 연합학습 기반 얼굴 인식 재구현](https://github.com/Bell-Myeong/FedFR-RE)** | FedFR 논문 기반 경량 재현 프로젝트 저장소입니다. Python·Conda 실행 환경, 연합학습 데이터 분할 및 학습 파이프라인을 다룹니다. |
+| **[FedFR-RE — 연합학습 기반 얼굴 인식 재구현](https://github.com/Bell-Myeong/FedFR-RE)** | 공개 FedFR 구현을 기반으로 데이터 분할·로더 및 LFW 평가 파이프라인을 수정한 연구용 재현 프로젝트입니다. Python, PyTorch, Conda를 사용합니다. |
 
 ## 기술 및 경험
 
@@ -30,8 +30,9 @@
 | 프로그래밍 | Python, Java, JavaScript, TypeScript |
 | 웹 개발 | Next.js, React, Tailwind CSS |
 | 모바일 개발 | Android |
-| 데이터 | Prisma, SQLite, 웹 크롤링, REST API, 자연어 처리 |
-| 개발 환경 | Git, GitHub, Node.js, Conda |
+| 데이터베이스·API | PostgreSQL, Supabase, Prisma, SQLite, REST API |
+| 데이터 처리·AI | 웹 데이터 파싱, Kuromoji, PyTorch |
+| 개발 환경 | Git, GitHub, Node.js, Conda, Android Studio, Docker 기반 Supabase |
 
 ## 관심 직무 및 학습 방향
 
